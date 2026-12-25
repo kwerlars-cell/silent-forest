@@ -1,0 +1,186 @@
+{
+  "source": "Poly Haven",
+  "license": "CC0 1.0 Universal (Public Domain)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "models": [
+    {
+      "id": "rock_moss_set_01",
+      "name": "rock_moss_set_01",
+      "source_url": "https://polyhaven.com/a/rock_moss_set_01",
+      "license": "CC0",
+      "usage": "Mossy boulders & rocky terrain clusters",
+      "entry": "/assets/models/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+      "bytes": 1937065,
+      "files": [
+        "/assets/models/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+        "/assets/models/rock_moss_set_01/textures/rock_moss_set_01_nor_gl_1k.jpg",
+        "/assets/models/rock_moss_set_01/rock_moss_set_01.bin",
+        "/assets/models/rock_moss_set_01/textures/rock_moss_set_01_rough_1k.jpg",
+        "/assets/models/rock_moss_set_01/textures/rock_moss_set_01_diff_1k.jpg"
+      ]
+    },
+    {
+      "id": "fern_02",
+      "name": "fern_02",
+      "source_url": "https://polyhaven.com/a/fern_02",
+      "license": "CC0",
+      "usage": "Realistic forest floor ferns",
+      "entry": "/assets/models/fern_02/fern_02_1k.gltf",
+      "bytes": 1146361,
+      "files": [
+        "/assets/models/fern_02/fern_02_1k.gltf",
+        "/assets/models/fern_02/textures/fern_02_arm_1k.jpg",
+        "/assets/models/fern_02/textures/fern_02_diff_1k.jpg",
+        "/assets/models/fern_02/textures/fern_02_nor_gl_1k.jpg",
+        "/assets/models/fern_02/fern_02.bin"
+      ]
+    },
+    {
+      "id": "tree_stump_01",
+      "name": "tree_stump_01",
+      "source_url": "https://polyhaven.com/a/tree_stump_01",
+      "license": "CC0",
+      "usage": "Photoscanned weathered tree stump",
+      "entry": "/assets/models/tree_stump_01/tree_stump_01_1k.gltf",
+      "bytes": 3939674,
+      "files": [
+        "/assets/models/tree_stump_01/tree_stump_01_1k.gltf",
+        "/assets/models/tree_stump_01/tree_stump_01.bin",
+        "/assets/models/tree_stump_01/textures/tree_stump_01_diff_1k.jpg",
+        "/assets/models/tree_stump_01/textures/tree_stump_01_nor_gl_1k.jpg",
+        "/assets/models/tree_stump_01/textures/tree_stump_01_arm_1k.jpg"
+      ]
+    },
+    {
+      "id": "wooden_crate_02",
+      "name": "wooden_crate_02",
+      "source_url": "https://polyhaven.com/a/wooden_crate_02",
+      "license": "CC0",
+      "usage": "Abandoned camp wooden crate",
+      "entry": "/assets/models/wooden_crate_02/wooden_crate_02_1k.gltf",
+      "bytes": 2236220,
+      "files": [
+        "/assets/models/wooden_crate_02/wooden_crate_02_1k.gltf",
+        "/assets/models/wooden_crate_02/textures/wooden_crate_02_diff_1k.jpg",
+        "/assets/models/wooden_crate_02/textures/wooden_crate_02_arm_1k.jpg",
+        "/assets/models/wooden_crate_02/wooden_crate_02.bin",
+        "/assets/models/wooden_crate_02/textures/wooden_crate_02_nor_gl_1k.jpg"
+      ]
+    },
+    {
+      "id": "wooden_bucket_01",
+      "name": "wooden_bucket_01",
+      "source_url": "https://polyhaven.com/a/wooden_bucket_01",
+      "license": "CC0",
+      "usage": "Abandoned camp wooden bucket",
+      "entry": "/assets/models/wooden_bucket_01/wooden_bucket_01_1k.gltf",
+      "bytes": 2331642,
+      "files": [
+        "/assets/models/wooden_bucket_01/wooden_bucket_01_1k.gltf",
+        "/assets/models/wooden_bucket_01/textures/wooden_bucket_01_arm_1k.jpg",
+        "/assets/models/wooden_bucket_01/wooden_bucket_01.bin",
+        "/assets/models/wooden_bucket_01/textures/wooden_bucket_01_diff_1k.jpg",
+        "/assets/models/wooden_bucket_01/textures/wooden_bucket_01_nor_gl_1k.jpg"
+      ]
+    },
+    {
+      "id": "wooden_lantern_01",
+      "name": "wooden_lantern_01",
+      "source_url": "https://polyhaven.com/a/wooden_lantern_01",
+      "license": "CC0",
+      "usage": "Camp & cabin lantern",
+      "entry": "/assets/models/wooden_lantern_01/wooden_lantern_01_1k.gltf",
+      "bytes": 3768780,
+      "files": [
+        "/assets/models/wooden_lantern_01/wooden_lantern_01_1k.gltf",
+        "/assets/models/wooden_lantern_01/textures/wooden_lantern_01_nor_gl_1k.jpg",
+        "/assets/models/wooden_lantern_01/textures/wooden_lantern_01_diff_1k.jpg",
+        "/assets/models/wooden_lantern_01/textures/wooden_lantern_01_glass_nor_gl_1k.jpg",
+        "/assets/models/wooden_lantern_01/textures/wooden_lantern_01_glass_arm_1k.jpg",
+        "/assets/models/wooden_lantern_01/textures/wooden_lantern_01_arm_1k.jpg",
+        "/assets/models/wooden_lantern_01/textures/wooden_lantern_01_glass_diff_1k.jpg",
+        "/assets/models/wooden_lantern_01/wooden_lantern_01.bin"
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "id": "forest_floor",
+      "name": "forest_floor",
+      "source_url": "https://polyhaven.com/a/forest_floor",
+      "license": "CC0",
+      "usage": "Primary forest ground PBR material",
+      "maps": {
+        "diffuse": "/assets/textures/forest_floor/diff.jpg",
+        "nor_gl": "/assets/textures/forest_floor/nor_gl.jpg",
+        "rough": "/assets/textures/forest_floor/rough.jpg"
+      },
+      "bytes": 3446310
+    },
+    {
+      "id": "brown_mud_leaves_01",
+      "name": "brown_mud_leaves_01",
+      "source_url": "https://polyhaven.com/a/brown_mud_leaves_01",
+      "license": "CC0",
+      "usage": "Mud & fallen leaves ground blending",
+      "maps": {
+        "diffuse": "/assets/textures/brown_mud_leaves_01/diff.jpg",
+        "nor_gl": "/assets/textures/brown_mud_leaves_01/nor_gl.jpg",
+        "rough": "/assets/textures/brown_mud_leaves_01/rough.jpg"
+      },
+      "bytes": 3337357
+    },
+    {
+      "id": "dry_river_pebbles",
+      "name": "dry_river_pebbles",
+      "source_url": "https://polyhaven.com/a/dry_river_pebbles",
+      "license": "CC0",
+      "usage": "Shoreline & lakebed pebbles",
+      "maps": {
+        "diffuse": "/assets/textures/dry_river_pebbles/diff.jpg",
+        "nor_gl": "/assets/textures/dry_river_pebbles/nor_gl.jpg",
+        "rough": "/assets/textures/dry_river_pebbles/rough.jpg"
+      },
+      "bytes": 2570740
+    },
+    {
+      "id": "cliff_side",
+      "name": "cliff_side",
+      "source_url": "https://polyhaven.com/a/cliff_side",
+      "license": "CC0",
+      "usage": "Mountain rim & rocky slope PBR",
+      "maps": {
+        "diffuse": "/assets/textures/cliff_side/diff.jpg",
+        "nor_gl": "/assets/textures/cliff_side/nor_gl.jpg",
+        "rough": "/assets/textures/cliff_side/rough.jpg"
+      },
+      "bytes": 2290172
+    },
+    {
+      "id": "weathered_planks",
+      "name": "weathered_planks",
+      "source_url": "https://polyhaven.com/a/weathered_planks",
+      "license": "CC0",
+      "usage": "Cabin deck, walls & built structures",
+      "maps": {
+        "diffuse": "/assets/textures/weathered_planks/diff.jpg",
+        "nor_gl": "/assets/textures/weathered_planks/nor_gl.jpg",
+        "rough": "/assets/textures/weathered_planks/rough.jpg"
+      },
+      "bytes": 1499935
+    },
+    {
+      "id": "bark_brown_02",
+      "name": "bark_brown_02",
+      "source_url": "https://polyhaven.com/a/bark_brown_02",
+      "license": "CC0",
+      "usage": "Detailed tree trunk & fallen log bark",
+      "maps": {
+        "diffuse": "/assets/textures/bark_brown_02/diff.jpg",
+        "nor_gl": "/assets/textures/bark_brown_02/nor_gl.jpg",
+        "rough": "/assets/textures/bark_brown_02/rough.jpg"
+      },
+      "bytes": 2013161
+    }
+  ]
+}
